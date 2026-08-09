@@ -40,8 +40,8 @@ actually recorded by the project. The following limitations apply:
   verified in the repository. Implementation does not substitute for the Constitution.
 - "Verified intelligence" in this context means intelligence governed by the
   ΔA ≤ ΔV law as implemented. It does not imply general-purpose AI certification.
-- Apache-2.0 license governs the code. No patent license, trademark license, or
-  certification is granted by use of this software.
+- The current version is not offered under an open-source license.
+- Commercial use requires a separately executed written agreement.
 - Enterprise pilot evidence, external certification, and paid deployment claims
   require separately documented and independently verifiable evidence.
 - This repository does not claim production TGLR federation, production Book Sentinel,
