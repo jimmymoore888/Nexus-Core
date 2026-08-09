@@ -47,6 +47,20 @@ actually recorded by the project. The following limitations apply:
 - This repository does not claim production TGLR federation, production Book Sentinel,
   or independent external audit completion.
 
+## Current proprietary licensing boundary
+
+Current repository materials are proprietary and agreement-gated. The current
+version is not released under an open-source license.
+
+- Access, acquisition, commercial use, deployment, modification, reproduction,
+  testing, AI training use, distribution, sublicensing, and derivative works
+  require a separately executed signed written agreement from Jimmy W. Moore.
+- Any rights necessarily granted through GitHub Terms of Service are limited to
+  those platform terms.
+- This boundary applies prospectively and does not revoke rights that were
+  validly granted to historical versions when Apache-2.0 notices were present.
+- Materials are provided AS IS, without warranty.
+
 ## Constitutional relationship
 
 The slogan is subordinate to the Nexus Core Constitution. It does not amend,

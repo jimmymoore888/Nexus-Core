@@ -19,8 +19,19 @@
    - Deleted root `LICENSE` file.
    - Repository history remained intact (deletion did not remove earlier commits).
 
+3. **Current PR branch state (copilot/fixlicense-consistency)**  
+   Verified facts:
+   - `package.json` metadata is set to `"license": "UNLICENSED"` and
+     `"private": true`.
+   - Root `package-lock.json` package metadata is set to `"license": "UNLICENSED"`.
+   - Root `LICENSE` now records current proprietary, agreement-gated terms for
+     the current repository materials, with a GitHub Terms of Service exception.
+
 ## Repository-history and grant continuity statement
 
 Deleting the former root license file did not rewrite repository history and
 did not revoke rights that were validly granted to historical versions when
 Apache-2.0 notices were present.
+
+Current proprietary notices are prospective in scope and preserve continuity of
+valid historical grants.
