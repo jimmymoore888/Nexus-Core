@@ -25,5 +25,5 @@ specifications, or executable controls.
 
 © 2026 Jimmy W. Moore. The musical composition, master recording,
 cover artwork, and associated audio rights remain separately controlled
-and are not contributed as executable software under the repository’s
-Apache License 2.0.
+and are not contributed as executable software under any open-source
+license for the current repository version.

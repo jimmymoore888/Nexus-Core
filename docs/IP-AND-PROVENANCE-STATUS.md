@@ -1,15 +1,14 @@
 # IP and Provenance Status
 
-This repository is provided under Apache License 2.0.
-
-Reference: https://www.apache.org/licenses/LICENSE-2.0
+The current repository version is not released under an open-source license.
+Current package metadata is `UNLICENSED` and `private: true`.
 
 ## Scope statements
 
-- Apache-2.0 grants copyright rights under the license terms.
-- Apache-2.0 Section 3 includes contributor patent grants, subject to the license conditions.
-- Apache-2.0 Section 6 excludes trademark licenses.
-- Existing public license notices remain in force unless explicitly superseded by authorized license changes.
+- Current repository materials are proprietary and agreement-gated for acquisition and use.
+- Any rights necessarily granted through GitHub Terms of Service remain governed by those platform terms.
+- Historical Apache-2.0 statements apply only to historical versions where Apache-2.0 notices were present.
+- Valid historical grants remain preserved in repository history continuity.
 
 ## Evidence and limits
 
