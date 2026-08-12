@@ -1,5 +1,18 @@
 # Nexus Core (v1.4.0-beta.1)
+## Constitutional Inheritance
 
+This repository participates in the shared RagTuff ↔ Nexus Core
+governing architecture.
+
+RagTuff defines the constitutional boundary.
+Nexus Core governs verified adaptation within that boundary.
+
+**Governing principle:**
+
+> A beneficial objective does not authorize prohibited methods.
+
+See [`CONSTITUTIONAL_INHERITANCE.md`](./CONSTITUTIONAL_INHERITANCE.md)
+for the complete governing specification.
 Research framework for deterministic verification governed by **ΔA ≤ ΔV**.
 
 - Engine version: **v0.1.1**
