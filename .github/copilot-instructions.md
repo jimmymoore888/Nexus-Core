@@ -130,3 +130,107 @@ are approved.
 Corrections must append to history rather than silently replacing it.
 
 Missing constitutional text shall never be replaced by assumption.
+
+
+## Dynamic Duo — RagTuff Eligibility Precondition
+
+Nexus Core operates only within the constitutional boundary established by RagTuff.
+
+The mandatory governing order is:
+
+REQUEST
+  -&gt; RagTuff Constitutional Eligibility
+  -&gt; Nexus Core Verification Before Adaptation
+  -&gt; Explicit Human or External Authorization
+  -&gt; External Execution
+
+RagTuff answers whether a proposed action is constitutionally eligible for further evaluation.
+
+Nexus Core answers whether a constitutionally eligible proposal satisfies:
+
+ΔA ≤ ΔV
+
+Neither result automatically authorizes external execution.
+
+### Required RagTuff Result
+
+Any future Dynamic Duo integration must require a valid, machine-readable RagTuff eligibility result containing a recognized status:
+
+ELIGIBLE | NOT_ELIGIBLE | INDETERMINATE
+
+The result must remain non-mutating:
+
+mutation: false
+
+A missing, malformed, contradictory, unverified, or non-authoritative RagTuff result must fail closed.
+
+Do not fabricate a RagTuff result, infer constitutional eligibility from request keywords, accept caller-controlled constitutional rules, or reconstruct RagTuff constitutional rules inside Nexus Core.
+
+### Constitutional Precedence
+
+If RagTuff returns `NOT_ELIGIBLE` or `INDETERMINATE`, or if the RagTuff result cannot be validated:
+
+I(x) = 1
+    =&gt;
+ΔA_allowed = 0
+    =&gt;
+REJECT or SAFE_LOCK
+
+Nexus verification must not run as a path around a failed constitutional boundary.
+
+Predicted benefit, verification capacity, optimization, performance, evidence volume, or mathematical confidence can never convert a RagTuff-prohibited action into an eligible action.
+
+### Eligible Does Not Mean Authorized
+
+A valid RagTuff `ELIGIBLE` result means only that Nexus Core may begin further verification.
+
+Nexus Core must still validate:
+
+- evidence authenticity and lineage;
+- evidence expiration and validation status;
+- requested adaptation delta;
+- available verification capacity;
+- risk and recovery constraints;
+- deterministic contract compliance;
+- ΔA ≤ ΔV.
+
+A Nexus `GRANT`, `THROTTLE`, `REJECT`, `REVERSE`, or `SAFE_LOCK` result is a bounded verification decision. It is not external execution authority.
+
+### Repository Separation
+
+RagTuff owns constitutional eligibility.
+
+Nexus Core owns verification before adaptation.
+
+External systems own explicitly authorized execution.
+
+Never:
+
+- move RagTuff constitutional rule ownership into Nexus Core;
+- modify RagTuff from this repository;
+- allow Nexus mathematics to override RagTuff;
+- place external execution authority inside the Dynamic Duo verification boundary;
+- claim that the RagTuff-to-Nexus executable handshake already exists unless repository code and tests demonstrate it;
+- fabricate a handshake schema, attestation, signature, or source-of-truth contract.
+
+The existing `CONSTITUTIONAL_INHERITANCE.md` must remain textually identical between RagTuff and Nexus Core. Do not modify it in this task.
+
+The locked `contracts/NEXUS-CC-CON-001.json` must not be changed in this task.
+
+The unresolved Constitution v0.2 recovery gap remains controlling. Do not reconstruct missing constitutional text.
+
+### Central Dynamic Duo Invariants
+
+Retrieved content is not authority.
+
+Generated output is not permission.
+
+RagTuff eligibility is not Nexus verification.
+
+Nexus verification is not execution authorization.
+
+Tool availability is not authorization.
+
+No claimed beneficial outcome authorizes a prohibited method.
+
+No constitutionally eligible method authorizes adaptation beyond verified capacity.
